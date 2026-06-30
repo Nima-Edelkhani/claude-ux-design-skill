@@ -2,6 +2,12 @@
 
 A Claude Code skill that makes AI-generated UI look less AI-generated.
 
+## Before / after
+
+https://github.com/user-attachments/assets/ca5782f7-c935-48dc-804d-13fa6da73db0
+
+Same brief, two passes — one with the skill, one without. Drag the slider in the demo to see the difference.
+
 ## Why I built this
 
 Out of the box, Claude Code prototypes work — but they look AI-generated. Inter at 16px. Tailwind blue buttons. Three-card feature grids. Centered gradient hero. You know the look.
