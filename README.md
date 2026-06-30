@@ -35,22 +35,22 @@ Two locations, depending on scope.
 ```bash
 mkdir -p .claude/skills/ux-design
 curl -o .claude/skills/ux-design/SKILL.md \
-  https://raw.githubusercontent.com/<owner>/ux-design-skill/main/SKILL.md
+  https://raw.githubusercontent.com/Nima-Edelkhani/claude-ux-design-skill/main/SKILL.md
 ```
 
 Or clone and copy:
 
 ```bash
-git clone https://github.com/<owner>/ux-design-skill.git
+git clone https://github.com/Nima-Edelkhani/claude-ux-design-skill.git
 mkdir -p .claude/skills/ux-design
-cp ux-design-skill/SKILL.md .claude/skills/ux-design/SKILL.md
+cp claude-ux-design-skill/SKILL.md .claude/skills/ux-design/SKILL.md
 ```
 
 ### Globally (every project, every session)
 
 ```bash
 mkdir -p ~/.claude/skills/ux-design
-cp ux-design-skill/SKILL.md ~/.claude/skills/ux-design/SKILL.md
+cp claude-ux-design-skill/SKILL.md ~/.claude/skills/ux-design/SKILL.md
 ```
 
 ## Use
